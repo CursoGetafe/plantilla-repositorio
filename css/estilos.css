@@ -160,14 +160,28 @@ header {
 }
 
 /*Contacto*/
-.sede__contacto, .como-llegar {
-  width: 60%;
+.sede__contacto,
+.como-llegar {
+  width: 95%;
   text-align: center;
   padding: 2rem;
   margin: 1rem; /* 'auto' a los lados centra la tarjeta al tener width: 80% */
   background-color: #fff;
   border-radius: 0.5rem;
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.25); /* Opacidad suavizada */
+
+  strong {
+    display: block; /* Hace que el texto de "En tren", "En autobús" y "En bici" se muestre en una línea separada */
+    margin-bottom: 0.2rem; /* Añade un pequeño margen inferior para separar el texto del contenido */
+ margin-top: 0.5rem; /* Añade un pequeño margen superior para separar el texto del contenido */
+  }
+
+  @media (min-width: 40em) {
+    width: 60%; /* Ajusta el ancho al 90% en pantallas pequeñas */
+    strong {
+      display: inline; /* Por defecto, el texto de "En tren", "En autobús" y "En bici" se muestra en línea con el contenido */
+    }
+  }
 }
 
 .contacto__main h1 {
@@ -210,8 +224,12 @@ header {
 
 .formulario__fila {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 1fr;
   gap: 1rem;
+
+  @media (min-width: 40em) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .reserva__datos-grid,
@@ -334,6 +352,7 @@ header {
   display: block;
   min-width: 13rem;
   min-height: 3.5rem;
+  width: 100%;
   margin-left: auto;
   border: 0;
   border-radius: 0.55rem;
@@ -345,7 +364,14 @@ header {
   letter-spacing: 0.02em;
   padding: 0.85rem 1.5rem;
   box-shadow: 0 0.3rem 0.75rem rgba(23, 107, 70, 0.22);
-  transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  transition:
+    background 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+
+  @media (min-width: 40em) {
+    width: auto;
+  }
 }
 
 .formulario__boton:hover {
