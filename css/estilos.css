@@ -47,7 +47,7 @@ header {
       list-style: none;
       display: flex;
       justify-content: center;
-      gap: 1rem;
+      gap: 0rem;
 
       li {
         a {
@@ -440,7 +440,7 @@ footer {
 
   header nav ul {
     flex-wrap: wrap;
-    gap: 0.25rem 0.5rem;
+    gap: 0rem;
   }
 
   header nav a {
