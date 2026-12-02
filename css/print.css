@@ -1,0 +1,113 @@
+@media print {
+	@page {
+		margin: 1.5cm;
+	}
+
+	html {
+		font-size: 11pt;
+	}
+
+	body {
+		margin: 0;
+		color: #000 !important;
+		background: #fff !important;
+		font-family: Arial, Helvetica, sans-serif;
+		line-height: 1.4;
+	}
+
+	*,
+	*::before,
+	*::after {
+		color: inherit !important;
+		background: transparent !important;
+		box-shadow: none !important;
+		text-shadow: none !important;
+	}
+
+	nav,
+	.navbar,
+	.navigation,
+	.menu,
+	.no-print,
+	[data-print="hide"],
+	button,
+	input,
+	select,
+	textarea,
+	video,
+	audio,
+	iframe {
+		display: none !important;
+	}
+
+	main,
+	article,
+	section,
+	.container,
+	.content {
+		width: 100% !important;
+		max-width: none !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		overflow: visible !important;
+	}
+
+	a,
+	a:visited {
+		color: #000 !important;
+		text-decoration: underline;
+	}
+
+	a[href^="http"]::after {
+		content: " (" attr(href) ")";
+		font-size: 9pt;
+		overflow-wrap: anywhere;
+	}
+
+	img,
+	svg {
+		max-width: 100% !important;
+		height: auto !important;
+		page-break-inside: avoid;
+		break-inside: avoid;
+	}
+
+	table {
+		width: 100%;
+		border-collapse: collapse;
+	}
+
+	thead {
+		display: table-header-group;
+	}
+
+	tr,
+	figure,
+	blockquote,
+	pre {
+		page-break-inside: avoid;
+		break-inside: avoid;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		page-break-after: avoid;
+		break-after: avoid;
+	}
+
+	p,
+	li {
+		orphans: 3;
+		widows: 3;
+	}
+
+	.page-break,
+	[data-print="page-break"] {
+		page-break-before: always;
+		break-before: page;
+	}
+}
