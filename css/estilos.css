@@ -26,6 +26,11 @@ main {
   flex: 1;                 /* 3. Empuja el footer siempre hasta el fondo */
 }
 
+h1, h2, h3 {
+  color: #1E7E52;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
 
 /* 3. Estructura de página (sesiones 9 y 10) */
 
@@ -409,3 +414,81 @@ footer {
 }
 
 /* 4. Componentes */
+
+@media (max-width: 48rem) {
+  main img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  header img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  header nav ul {
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+  }
+
+  header nav a {
+    display: inline-block;
+    padding: 0.45rem 0.6rem;
+  }
+
+  .inicio__main,
+  .servicios__main,
+  .reservas__main,
+  .tarifas__main,
+  .contacto__main {
+    gap: 1rem;
+    padding: 1.25rem 0.75rem;
+  }
+
+  .razones__inicio,
+  .acciones__inicio,
+  .resumen__negocio,
+  .citas__clientes,
+  .alquiler__bicicletas,
+  .taller__reparaciones,
+  .revision__bicicletas,
+  .rutas__guiadas,
+  .glosario__cliente,
+  .sede__contacto,
+  .como-llegar {
+    width: 100%;
+    max-width: 42rem;
+    margin: 0;
+    padding: 1.25rem;
+  }
+
+  .tarifas__tabla,
+  .horario__tabla {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 0;
+  }
+
+  .reservas__formulario,
+  .contacto__formulario {
+    width: 100%;
+    margin: 0;
+    padding: 1.25rem;
+  }
+
+  .formulario__fila,
+  .reserva__datos-grid,
+  .reserva__opciones-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .formulario fieldset {
+    padding: 1rem;
+  }
+
+  .formulario__boton {
+    width: 100%;
+  }
+}
