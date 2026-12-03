@@ -7,94 +7,154 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/print.css" media="print">
   <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO: título único y descriptivo, por ejemplo «Servicios · Rueda Libre» -->
   <title>Servicios · Rueda Libre</title>
-  <!-- TODO (sesión 8): enlaza aquí tu hoja de estilos -->
 </head>
 <body>
-  <header class="servicios__header">
-    <!-- Salto al contenido principal -->
+  <header class="site-header">
     <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
-    <img src="./assets/logo.jpg" alt="Logo de Rueda Libre" class="servicios__logo" width="200">
-    <!-- TODO: nombre o logo del negocio -->
-    <nav class="servicios__nav" aria-label="Principal">
-      <ul>
-        <li><a title="Ir a la página de inicio" href="index.html">Inicio</a></li>
-        <li><a title="Ver nuestros servicios" href="servicios.html" aria-current="page">Servicios</a></li>
-        <li><a title="Consultar nuestras tarifas" href="tarifas.html">Tarifas</a></li>
-        <li><a title="Hacer una reserva" href="reserva.html">Reserva</a></li>
-        <li><a title="Contactar con nosotros" href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html" aria-label="Rueda Libre, inicio">
+        <img src="./assets/logo.jpg" alt="" width="480" height="135">
+      </a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html" aria-current="page">Servicios</a></li>
+          <li><a href="tarifas.html">Tarifas</a></li>
+          <li><a href="reserva.html">Reserva</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="site-header__cta" href="reserva.html">Reserva tu bici</a>
+    </div>
   </header>
 
   <main id="contenido-principal" class="servicios__main">
-  <h1>Todo lo que necesitas para moverte en bici, en un solo sitio.</h1>
-  
-  <article class="alquiler__bicicletas">
-    <img src="./assets/bici-montana-800.png" alt="Bicicleta eléctrica de montaña con ruedas anchas" width="400" height="260">
-    <h2>Alquiler de bicicletas eléctricas</h2>
-    <p>Elige entre tres modelos y alquílala por horas, por días o por fin de semana. Incluye casco, candado y cargador de viaje.</p>
-    <ul>
-      <li><strong>Urbana:</strong> cómoda y con cesta, ideal para la ciudad. Autonomía aproximada: 70 km.</li>
-      <li><strong>Montaña:</strong> ruedas anchas y suspensión, para caminos de tierra. Autonomía aproximada: 60 km.</li>
-      <li><strong>Plegable:</strong> ligera y fácil de guardar, para combinar con el tren. Autonomía aproximada: 45 km.</li>
-    </ul>
-  </article>
+    <section class="servicios__intro servicios__contenedor" aria-labelledby="servicios-titulo">
+      <p class="servicios__insignia">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3.5 17.5a2.1 2.1 0 0 0 3 3l4.8-4.8a5 5 0 0 0 6.4-6.4l-3.1 3.1-3.2-3.2 3.3-2.9Z"/></svg>
+        Alquiler, taller y rutas · Getafe
+      </p>
+      <h1 id="servicios-titulo">Todo lo que necesitas para moverte en bici, en un solo sitio.</h1>
+    </section>
 
-  <article class="taller__reparaciones">
-    <h2>Taller y reparaciones</h2>
-    <p>Reparamos cualquier bicicleta, sea eléctrica o no.</p>
-    <ul>
-      <li>Cambio de cámara y cubierta.</li>
-      <li>Ajuste de frenos y cambios.</li>
-      <li>Centrado de ruedas.</li>
-      <li>Engrase y limpieza de la transmisión.</li>
-    </ul>
-  </article>
+    <section class="servicios__alquiler servicios__contenedor" aria-labelledby="alquiler-titulo">
+      <article class="servicios__alquiler-card">
+        <div class="servicios__alquiler-imagen">
+          <img src="./assets/bici-montana-800.png" alt="Ilustración de una bicicleta para recorrer Getafe y sus alrededores" width="800" height="500">
+        </div>
+        <div class="servicios__alquiler-contenido">
+          <div class="servicios__alquiler-cabecera">
+            <h2 id="alquiler-titulo">Alquiler de bicicletas eléctricas</h2>
+            <span class="servicios__incluido">Casco y candado incluidos</span>
+          </div>
+          <p>Elige entre tres modelos y alquílala por horas, por días o por fin de semana. Incluye casco, candado y cargador de viaje.</p>
 
-  <article class="revision__bicicletas">
-    <h2>Revisión de batería y motor</h2>
-    <p>Comprobamos el estado de la batería, el motor y la electrónica de tu bici eléctrica y te entregamos un informe.</p>
-    <ul>
-      <li>Comprobación visual y de conexiones.</li>
-      <li>Medición de la capacidad de la batería.</li>
-      <li>Prueba del motor con carga.</li>
-      <li>Entrega del informe y recomendaciones.</li>
-    </ul>
-  </article>
+          <div class="servicios__modelos">
+            <article class="servicios__modelo">
+              <h3>Urbana</h3>
+              <p class="servicios__autonomia">Autonomía aprox. <strong>70 km</strong></p>
+              <p>Cómoda y con cesta, ideal para la ciudad.</p>
+            </article>
+            <article class="servicios__modelo">
+              <h3>Montaña</h3>
+              <p class="servicios__autonomia">Autonomía aprox. <strong>60 km</strong></p>
+              <p>Ruedas anchas y suspensión para caminos de tierra.</p>
+            </article>
+            <article class="servicios__modelo">
+              <h3>Plegable</h3>
+              <p class="servicios__autonomia">Autonomía aprox. <strong>45 km</strong></p>
+              <p>Ligera y fácil de guardar, para combinar con el tren.</p>
+            </article>
+          </div>
+          <a class="servicios__boton" href="reserva.html">Reserva una bicicleta</a>
+        </div>
+      </article>
+    </section>
 
-  <article class="rutas__guiadas">
-    <h2>Rutas guiadas (fines de semana)</h2>
-    <p>Salimos en grupo por caminos tranquilos de los alrededores de Getafe.</p>
-    <p>Los grupos son de hasta 8 personas.</p>
-    <p><a href="contacto.html">Consulta las fechas en la tienda</a></p>
-  </article>
+    <section class="servicios__talleres" aria-label="Taller y revisión">
+      <div class="servicios__contenedor servicios__talleres-grid">
+        <article class="servicios__tarjeta">
+          <div class="servicios__icono servicios__icono--ambar" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M29 11a11 11 0 0 0-13 14L7 34a5 5 0 0 0 7 7l9-9a11 11 0 0 0 14-13l-7 7-8-8 7-7Z"/></svg>
+          </div>
+          <h2>Taller y reparaciones</h2>
+          <p>Reparamos cualquier bicicleta, sea eléctrica o no.</p>
+          <ul>
+            <li><span aria-hidden="true">✓</span>Cambio de cámara y cubierta.</li>
+            <li><span aria-hidden="true">✓</span>Ajuste de frenos y cambios.</li>
+            <li><span aria-hidden="true">✓</span>Centrado de ruedas.</li>
+            <li><span aria-hidden="true">✓</span>Engrase y limpieza de la transmisión.</li>
+          </ul>
+          <a class="servicios__boton servicios__boton--secundario" href="reserva.html">Pedir cita de taller</a>
+        </article>
 
-  <section class="glosario__cliente">
-    <h2>Glosario del cliente</h2>
-    <dl>
-      <dt><dfn>Autonomía</dfn></dt>
-      <dd>Kilómetros que recorre la bici con la batería completa.</dd>
-      <dt><dfn>Pedaleo asistido</dfn></dt>
-      <dd>El motor ayuda mientras pedaleas y se desconecta al dejar de pedalear.</dd>
-      <dt><dfn>Batería</dfn></dt>
-      <dd>Depósito de energía de la bici eléctrica; se recarga en un enchufe normal.</dd>
-    </dl>
-  </section>
-</main>
+        <article class="servicios__tarjeta">
+          <div class="servicios__icono servicios__icono--verde" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M20 6h8v5h-8zM17 11h14a4 4 0 0 1 4 4v25H13V15a4 4 0 0 1 4-4Z"/><path d="m27 17-8 12h6l-3 7 9-13h-6l2-6Z"/></svg>
+          </div>
+          <h2>Revisión de batería y motor</h2>
+          <p>Comprobamos la batería, el motor y la electrónica de tu bici eléctrica y te entregamos un informe.</p>
+          <ul>
+            <li><span aria-hidden="true">✓</span>Comprobación visual y de conexiones.</li>
+            <li><span aria-hidden="true">✓</span>Medición de la capacidad de la batería.</li>
+            <li><span aria-hidden="true">✓</span>Prueba del motor con carga.</li>
+            <li><span aria-hidden="true">✓</span>Informe y recomendaciones.</li>
+          </ul>
+          <a class="servicios__boton servicios__boton--secundario" href="reserva.html">Solicitar diagnóstico</a>
+        </article>
+      </div>
+    </section>
 
+    <section class="servicios__extras servicios__contenedor" aria-label="Rutas guiadas y glosario">
+      <article class="servicios__rutas">
+        <div class="servicios__rutas-ilustracion" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 57S51 41 51 24a19 19 0 1 0-38 0c0 17 19 33 19 33Z"/><circle cx="32" cy="24" r="6"/><path d="M14 48H7m50 0h-7"/></svg>
+        </div>
+        <div class="servicios__rutas-cabecera">
+          <h2>Rutas guiadas (fines de semana)</h2>
+          <span>Máximo 8 personas</span>
+        </div>
+        <p>Salimos en grupo por caminos tranquilos de los alrededores de Getafe. Los grupos son de hasta 8 personas para disfrutar del recorrido a buen ritmo.</p>
+        <a class="servicios__enlace" href="contacto.html">Consulta las fechas en la tienda <span aria-hidden="true">→</span></a>
+      </article>
 
-  <footer>
-    <!-- TODO: dirección, teléfono (tel:) y correo (mailto:) -->
-    <p>&copy; Rueda Libre</p>
-    <p>Direccion: Calle Principal, 123</p>
-    <p>Teléfono: <a href="tel:+34915555555">+34 915 55 55 55</a></p>
-    <p>Correo: <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a></p>
+      <section class="servicios__glosario" aria-labelledby="glosario-titulo">
+        <h2 id="glosario-titulo">Glosario del cliente</h2>
+        <dl>
+          <div>
+            <dt><dfn>Autonomía</dfn></dt>
+            <dd>Kilómetros que recorre la bici con la batería completa.</dd>
+          </div>
+          <div>
+            <dt><dfn>Pedaleo asistido</dfn></dt>
+            <dd>El motor ayuda mientras pedaleas y se desconecta al dejar de pedalear.</dd>
+          </div>
+          <div>
+            <dt><dfn>Batería</dfn></dt>
+            <dd>Depósito de energía de la bici eléctrica; se recarga en un enchufe normal.</dd>
+          </div>
+        </dl>
+      </section>
+    </section>
+  </main>
+
+  <footer id="contacto" class="servicios__footer">
+    <div class="servicios__contenedor servicios__footer-contenido">
+      <div>
+        <p class="servicios__footer-marca">© Rueda Libre</p>
+        <p>Taller y bicis eléctricas en Getafe</p>
+      </div>
+      <address>
+        <span>Calle Principal, 123 · Getafe</span>
+        <a href="tel:+34915555555">+34 915 55 55 55</a>
+        <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a>
+      </address>
+    </div>
   </footer>
 </body>
 </html>

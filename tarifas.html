@@ -1,128 +1,180 @@
 <!DOCTYPE html>
 <!--
-  Página: Servicios · Rueda Libre
+  Página: Tarifas · Rueda Libre
   Equipo: NOMBRE DEL EQUIPO
   Última revisión: FECHA
 -->
 <html lang="es">
-
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/print.css" media="print">
   <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO: título único y descriptivo, por ejemplo «Servicios · Rueda Libre» -->
   <title>Tarifas · Rueda Libre</title>
-  <!-- TODO (sesión 8): enlaza aquí tu hoja de estilos -->
 </head>
-
 <body>
-  <header class="servicios__header">
-    <!-- Salto al contenido principal -->
+  <header class="site-header">
     <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
-    <!-- TODO: nombre o logo del negocio -->
-     <img src="./assets/logo.jpg" alt="Logo de Rueda Libre" class="servicios__logo" width="200">
-    <nav class="tarifas__nav" aria-label="Principal">
-      <ul>
-        <li><a title="Ir a la página de inicio" href="index.html">Inicio</a></li>
-        <li><a title="Ver nuestros servicios" href="servicios.html">Servicios</a></li>
-        <li><a title="Consultar nuestras tarifas" href="tarifas.html" aria-current="page">Tarifas</a></li>
-        <li><a title="Hacer una reserva" href="reserva.html">Reserva</a></li>
-        <li><a title="Contactar con nosotros" href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html" aria-label="Rueda Libre, inicio">
+        <img src="./assets/logo.jpg" alt="" width="480" height="135">
+      </a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="tarifas.html" aria-current="page">Tarifas</a></li>
+          <li><a href="reserva.html">Reserva</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="site-header__cta" href="reserva.html">Reserva tu bici</a>
+    </div>
   </header>
 
   <main id="contenido-principal" class="tarifas__main">
-    <h1>Tarifas</h1>
-    <p>Descubre nuestras tarifas competitivas para alquilar bici eléctrica.</p>
-    
-    <table class="tarifas__tabla">
-      <caption>Tarifas de alquiler de bicicletas eléctricas</caption>
-      <thead>
-        <tr>
-          <th rowspan="2" scope="col">Servicio</th>
-          <th colspan="3" scope="col">Alquiler</th>
-        </tr>
-        <tr>
-          <th scope="col">Por hora</th>
-          <th scope="col">Por día</th>
-          <th scope="col">Por fin de semana</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Urbana</td>
-          <td>6 €</td>
-          <td>25 €</td>
-          <td>45 €</td>
-        </tr>
-        <tr>
-          <td>Montaña</td>
-          <td>9 €</td>
-          <td>38 €</td>
-          <td>70 €</td>
-        </tr>
-        <tr>
-          <td>Plegable</td>
-          <td>5 €</td>
-          <td>20 €</td>
-          <td>35 €</td>
-        </tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <td colspan="4">Fianza en todos los modelos: 50 €, que se devuelve al entregar la bici.</td>
-        </tr>
-      </tfoot>
-    </table>
-  
-    <table class="horario__tabla">
-      
-  <caption>HORARIO DE APERTURA</caption>
-  <thead>
-    <tr>
-      <th scope="col">Día</th>
-      <th scope="col">Mañana</th>
-      <th scope="col">Tarde</th>
-      <th scope="col">Observaciones</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Lunes a viernes</td>
-      <td>9:30 a 14:00</td>
-      <td>16:30 a 20:00</td>
-      <td>Apertura habitual</td>
-    </tr>
-    <tr>
-      <td>Sábado</td>
-      <td>10:00 a 14:00</td>
-      <td>Cerrado</td>
-      <td rowspan="2">Rutas guiadas: consultar fechas</td>
-    </tr>
-    <tr>
-      <td>Domingo</td>
-      <td colspan="2">Cerrado</td>
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <td colspan="4"><strong>Nota:</strong> Agosto, de 10:00 a 14:00 de lunes a sábado.</td>
-    </tr>
-  </tfoot>
-</table>
+    <section class="tarifas__intro tarifas__contenedor" aria-labelledby="tarifas-titulo">
+      <div>
+        <p class="tarifas__insignia">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Precios claros · Alquiler por horas, días y fin de semana
+        </p>
+        <h1 id="tarifas-titulo">Tarifas</h1>
+        <p>Consulta los precios de alquiler de nuestras bicicletas eléctricas y el horario de la tienda.</p>
+      </div>
+      <a class="tarifas__boton" href="reserva.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="18.5" r="3"/><circle cx="18.5" cy="18.5" r="3"/><path d="m5.5 18.5 4-8h5l4 8M9.5 10.5h5m-2-4 2 4m-2-4h3"/></svg>
+        Reserva tu bici
+      </a>
+    </section>
 
-</main>
+    <section class="tarifas__contenedor tarifas__precios" aria-labelledby="alquiler-titulo">
+      <article class="tarifas__panel">
+        <div class="tarifas__panel-cabecera">
+          <div class="tarifas__panel-titulo">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="11" cy="34" r="7"/><circle cx="37" cy="34" r="7"/><path d="m11 34 9-18h9l8 18M20 16h9m-4-7 4 7m-4-7h6M20 16l8 18"/></svg>
+            <h2 id="alquiler-titulo">Tarifas de alquiler de bicicletas eléctricas</h2>
+          </div>
+          <span class="tarifas__incluido">Casco y candado incluidos</span>
+        </div>
 
-  <footer>
-    <!-- TODO: dirección, teléfono (tel:) y correo (mailto:) -->
-    <p>&copy; Rueda Libre</p>
-    <p>Direccion: Calle Principal, 123</p>
-    <p>Teléfono: <a href="tel:+34915555555">+34 915 55 55 55</a></p>
-    <p>Correo: <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a></p>
+        <div class="tarifas__tabla-scroll" tabindex="0" aria-label="Tabla de precios de alquiler; desplázate horizontalmente para ver todas las tarifas">
+          <table class="tarifas__tabla">
+            <caption>Tarifas de alquiler de bicicletas eléctricas</caption>
+            <thead>
+              <tr>
+                <th rowspan="2" scope="col">Modelo</th>
+                <th colspan="3" scope="colgroup">Alquiler</th>
+              </tr>
+              <tr>
+                <th scope="col">Por hora</th>
+                <th scope="col">Por día</th>
+                <th scope="col">Por fin de semana</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <span class="tarifas__modelo">Urbana</span>
+                  <span class="tarifas__detalle">Cómoda y con cesta · 70 km de autonomía</span>
+                </th>
+                <td>6 €</td>
+                <td>25 €</td>
+                <td>45 €</td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="tarifas__modelo">Montaña</span>
+                  <span class="tarifas__detalle">Ruedas anchas y suspensión · 60 km de autonomía</span>
+                </th>
+                <td>9 €</td>
+                <td>38 €</td>
+                <td>70 €</td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="tarifas__modelo">Plegable</span>
+                  <span class="tarifas__detalle">Ligera para combinar con tren · 45 km de autonomía</span>
+                </th>
+                <td>5 €</td>
+                <td>20 €</td>
+                <td>35 €</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4"><strong>Fianza para todos los modelos: 50 €.</strong> Se devuelve al entregar la bici.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="tarifas__horarios">
+      <div class="tarifas__contenedor">
+        <article class="tarifas__panel">
+          <div class="tarifas__panel-cabecera tarifas__panel-cabecera--horario">
+            <div class="tarifas__panel-titulo">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 14v11l8 5"/></svg>
+              <h2 id="horario-titulo">Horario de apertura</h2>
+            </div>
+          </div>
+
+          <div class="tarifas__tabla-scroll" tabindex="0" aria-label="Tabla de horarios; desplázate horizontalmente para ver todas las columnas">
+            <table class="horario__tabla" aria-labelledby="horario-titulo">
+              <caption>Horario de apertura de Rueda Libre</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Día</th>
+                  <th scope="col">Mañana</th>
+                  <th scope="col">Tarde</th>
+                  <th scope="col">Observaciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Lunes a viernes</th>
+                  <td>9:30 a 14:00</td>
+                  <td>16:30 a 20:00</td>
+                  <td>Apertura habitual</td>
+                </tr>
+                <tr>
+                  <th scope="row">Sábado</th>
+                  <td>10:00 a 14:00</td>
+                  <td>Cerrado</td>
+                  <td rowspan="2" class="tarifas__observacion">Rutas guiadas: consultar fechas</td>
+                </tr>
+                <tr>
+                  <th scope="row">Domingo</th>
+                  <td colspan="2">Cerrado</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="4"><strong>Horario de agosto:</strong> de 10:00 a 14:00, de lunes a sábado.</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="tarifas__footer">
+    <div class="tarifas__contenedor tarifas__footer-contenido">
+      <div>
+        <p class="tarifas__footer-marca">© Rueda Libre</p>
+        <p>Taller y bicis eléctricas en Getafe</p>
+      </div>
+      <address>
+        <span>Calle Principal, 123 · Getafe</span>
+        <a href="tel:+34915555555">+34 915 55 55 55</a>
+        <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a>
+      </address>
+    </div>
   </footer>
 </body>
-
 </html>

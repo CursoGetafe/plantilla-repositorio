@@ -5,126 +5,171 @@
   Última revisión: FECHA
 -->
 <html lang="es">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
-
-  <!-- TODO: título único y descriptivo, por ejemplo «Sede y contacto · Rueda Libre» -->
-  <title>Sede y contacto · Rueda Libre</title>
-  <!-- TODO (sesión 8): enlaza aquí tu hoja de estilos -->
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+  <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
+  <title>Sede y contacto · Rueda Libre</title>
 </head>
-
 <body>
-  <header>
-    <!-- Salto al contenido principal -->
+  <header class="site-header">
     <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
-    <!-- TODO: nombre o logo del negocio -->
-    <img src="./assets/logo.jpg" alt="Logo de Rueda Libre" class="servicios__logo" width="200">
-    <nav class="contacto__nav" aria-label="Principal">
-      <ul>
-        <li><a title="Ir a la página de inicio" href="index.html">Inicio</a></li>
-        <li><a title="Ver nuestros servicios" href="servicios.html">Servicios</a></li>
-        <li><a title="Consultar nuestras tarifas" href="tarifas.html">Tarifas</a></li>
-        <li><a title="Hacer una reserva" href="reserva.html">Reserva</a></li>
-        <li><a title="Contactar con nosotros" href="contacto.html" aria-current="page">Contacto</a></li>
-      </ul>
-    </nav>
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html" aria-label="Rueda Libre, inicio">
+        <img src="./assets/logo.jpg" alt="" width="480" height="135">
+      </a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="tarifas.html">Tarifas</a></li>
+          <li><a href="reserva.html">Reserva</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="site-header__cta" href="reserva.html">Reserva tu bici</a>
+    </div>
   </header>
 
   <main id="contenido-principal" class="contacto__main">
-    <!-- TODO: un único h1 con el título de la página -->
-    <h1>Sede y contacto</h1>
-    <div class="sede__contacto">
-      <h2>Visítanos</h2>
-      <!-- TODO (sesión 3): sustituye por el texto real de la carpeta «textos» -->
-      <p>Dirección:</p>
-      <address>
-        Calle de la Rueda, 12<br>
-        28901 Getafe (Madrid)
-      </address>
-      <p>Teléfono: <a href="tel:+34910000000">910 000 000</a>
+    <section class="contacto__page-intro contacto__contenedor" aria-labelledby="contacto-titulo">
+      <p class="contacto__insignia">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>
+        Getafe Centro · Madrid
       </p>
-      <p>Correo: <a href="mailto:hola@ruedalibre.example">hola@ruedalibre.example</a>
-      </p>
-    </div>
-    <div aria-labelledby="como-llegar" class="como-llegar">
-      <h2 id="como-llegar">Cómo llegar</h2>
-      <ul>
-        <li><strong>En tren:</strong> Línea de Cercanías, estación de Getafe Centro, a 10 minutos andando.</li>
-        <li><strong>En autobús:</strong> Varias líneas urbanas paran a menos de 200 m.</li>
-        <li><strong>En bici:</strong> Por el carril bici del barrio, hasta la puerta.</li>
-      </ul>
-      <br>
-      <p>Aparcamiento de bicis: gratuito, a la puerta del local.
-      </p>
-      <p>Accesibilidad del local: acceso a nivel de calle, sin escalones.
-      </p>
-      <br>
-      <iframe title="Mapa de Rueda Libre en Getafe"
-        src="https://www.openstreetmap.org/export/embed?bbox=-3.747547566890717%2C40.293602442035734%2C-3.744028508663178%2C40.295429343141166&amp;layer=mapnik&amp;marker=40.29451589876237%2C-3.745788037776947"
-        width="425" height="350" loading="lazy"></iframe><br><small>
-        <br>
-        <a href="https://www.openstreetmap.org/?mlat=40.294516&amp;mlon=-3.745788#map=19/40.294516/-3.745788" target="_blank" rel="noopener noreferrer">Ver el mapa más grande en otra ventana</a></small>
-    </div>
+      <h1 id="contacto-titulo">Sede y contacto</h1>
+    </section>
 
-    <div class="contacto__formulario" aria-labelledby="formulario-contacto">
-      <h2 id="formulario-contacto">Escríbenos</h2>
-      <p class="contacto__intro">Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
-      <form action="#" method="post" class="formulario">
-        <fieldset>
-          <legend>Tus datos</legend>
-          <div class="formulario__fila">
+    <section class="contacto__layout contacto__contenedor" aria-label="Visita nuestra tienda o escríbenos">
+      <div class="contacto__columna">
+        <article class="contacto__tarjeta contacto__visitanos">
+          <h2>Visítanos</h2>
+          <address>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>
+            <span>Calle de la Rueda, 12<br>28901 Getafe (Madrid)</span>
+          </address>
+          <p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 1.1 3.8 2 2 0 0 1 3.1 1.6h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L6.7 9.3a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.7 2Z"/></svg>
+            <a href="tel:+34915555555">+34 915 55 55 55</a>
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a>
+          </p>
+        </article>
+
+        <article class="contacto__tarjeta contacto__rutas" aria-labelledby="como-llegar">
+          <h2 id="como-llegar">Cómo llegar</h2>
+          <ul class="contacto__indicaciones">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M3 19h18M7 7h10M7 11h10M7 15h3m4 0h3"/></svg>
+              <span><strong>En tren:</strong> Línea de Cercanías, estación de Getafe Centro, a 10 minutos andando.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18l-2-6H5l-2 6Zm0 0v7h18v-7M7 18v2m10-2v2M7 14h.01M17 14h.01"/></svg>
+              <span><strong>En autobús:</strong> Varias líneas urbanas paran a menos de 200 m.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="m6 17 4-8h5l3 8M10 9h5m-2-3 2 3"/></svg>
+              <span><strong>En bici:</strong> Por el carril bici del barrio, hasta la puerta.</span>
+            </li>
+          </ul>
+
+          <ul class="contacto__facilidades" aria-label="Servicios de acceso">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h18l-2-6H5l-2 6Zm0 0v3h18v-3M7 11l2-4h6l2 4M7 20v1m10-1v1"/></svg>
+              Aparcamiento de bicis gratuito a la puerta
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="m9 21 2-7-3-2 2-4h5l2 5h-4l-1 4 4 4"/></svg>
+              Acceso a nivel de calle, sin escalones
+            </li>
+          </ul>
+
+          <div class="contacto__mapa">
+            <iframe
+              title="Mapa de Rueda Libre en Getafe"
+              src="https://www.openstreetmap.org/export/embed?bbox=-3.747547566890717%2C40.293602442035734%2C-3.744028508663178%2C40.295429343141166&amp;layer=mapnik&amp;marker=40.29451589876237%2C-3.745788037776947"
+              loading="lazy">
+            </iframe>
+            <a href="https://www.openstreetmap.org/?mlat=40.294516&amp;mlon=-3.745788#map=19/40.294516/-3.745788" target="_blank" rel="noopener noreferrer">
+              Ver el mapa más grande en otra ventana <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <section class="contacto__form-card" aria-labelledby="formulario-contacto">
+        <div class="contacto__form-intro">
+          <h2 id="formulario-contacto">Escríbenos</h2>
+          <p>Cuéntanos qué necesitas y te responderemos lo antes posible.</p>
+        </div>
+
+        <form action="#" method="post" class="formulario contacto__form">
+          <fieldset>
+            <legend>Tus datos</legend>
+            <div class="formulario__fila">
+              <div class="formulario__campo">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Ej. Luis García" required>
+              </div>
+              <div class="formulario__campo">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="tu@correo.es" required>
+              </div>
+              <div class="formulario__campo contacto__campo-completo">
+                <label for="telefono">Teléfono <span>(opcional)</span></label>
+                <input type="tel" id="telefono" name="telefono" autocomplete="tel" pattern="[0-9 +\(\)\-]{9,15}" placeholder="+34 600 000 000">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tu consulta</legend>
             <div class="formulario__campo">
-              <label for="nombre">Nombre completo</label>
-              <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+              <label for="asunto">Asunto</label>
+              <select id="asunto" name="asunto" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option value="alquiler">Alquiler de bici</option>
+                <option value="taller">Taller y reparaciones</option>
+                <option value="ruta">Ruta guiada</option>
+                <option value="otro">Otra consulta</option>
+              </select>
             </div>
             <div class="formulario__campo">
-              <label for="email">Correo electrónico</label>
-              <input type="email" id="email" name="email" autocomplete="email" required>
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" maxlength="500" rows="5" placeholder="Escribe aquí tu consulta sobre alquileres, reparación en taller o rutas guiadas." required></textarea>
             </div>
-          </div>
-          <div class="formulario__campo">
-            <label for="telefono">Teléfono <span>(opcional)</span></label>
-            <input type="tel" id="telefono" name="telefono" autocomplete="tel" pattern="[0-9 +()-]{9,15}">
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Tu consulta</legend>
-          <div class="formulario__campo">
-            <label for="asunto">Asunto</label>
-            <select id="asunto" name="asunto" required>
-              <option value="" selected disabled>Selecciona una opción</option>
-              <option value="alquiler">Alquiler de bici</option>
-              <option value="taller">Taller y reparaciones</option>
-              <option value="ruta">Ruta guiada</option>
-              <option value="otro">Otra consulta</option>
-            </select>
-          </div>
-          <div class="formulario__campo">
-            <label for="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" maxlength="500" rows="5" required></textarea>
-          </div>
-        </fieldset>
-        <label class="formulario__consentimiento" for="confirmacion">
-          <input type="checkbox" id="confirmacion" name="confirmacion" required>
-          <span>He leído y acepto que Rueda Libre use mis datos para responder a esta consulta.</span>
-        </label>
-        <button type="submit" class="formulario__boton">Enviar consulta</button>
-      </form>
-    </div>
+          </fieldset>
+
+          <label class="formulario__consentimiento" for="confirmacion">
+            <input type="checkbox" id="confirmacion" name="confirmacion" required>
+            <span>He leído y acepto que Rueda Libre use mis datos para responder a esta consulta.</span>
+          </label>
+
+          <button type="submit" class="formulario__boton">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg>
+            Enviar consulta
+          </button>
+        </form>
+      </section>
+    </section>
   </main>
 
-  <footer>
-    <!-- TODO: dirección, teléfono (tel:) y correo (mailto:) -->
-    <p>&copy; Rueda Libre</p>
-    <p>Direccion: Calle Principal, 123</p>
-    <p>Teléfono: <a href="tel:+34915555555">+34 915 55 55 55</a></p>
-    <p>Correo: <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a></p>
+  <footer id="contacto" class="contacto__footer">
+    <div class="contacto__contenedor contacto__footer-contenido">
+      <div>
+        <p class="contacto__footer-marca">© Rueda Libre</p>
+        <p>Taller y bicis eléctricas en Getafe</p>
+      </div>
+      <address>
+        <span>Calle de la Rueda, 12 · Getafe</span>
+        <a href="tel:+34915555555">+34 915 55 55 55</a>
+        <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a>
+      </address>
+    </div>
   </footer>
 </body>
-
 </html>

@@ -7,66 +7,147 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/print.css" media="print">
   <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO: título único y descriptivo, por ejemplo «Inicio · Rueda Libre» -->
   <title>Inicio · Rueda Libre</title>
-  <!-- TODO (sesión 8): enlaza aquí tu hoja de estilos -->
 </head>
 <body>
-  <header>
-    <!-- Salto al contenido principal -->
+  <header class="inicio__header">
     <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
-    <!-- TODO: nombre o logo del negocio -->
-     <img src="./assets/logo.jpg" alt="Logo de Rueda Libre" class="servicios__logo" width="200">
-    <nav class="inicio__nav" aria-label="Principal">
-      <ul>
-        <li><a title="Ir a la página de inicio" href="index.html" aria-current="page">Inicio</a></li>
-        <li><a title="Ver nuestros servicios" href="servicios.html">Servicios</a></li>
-        <li><a title="Consultar nuestras tarifas" href="tarifas.html">Tarifas</a></li>
-        <li><a title="Hacer una reserva" href="reserva.html">Reserva</a></li>
-        <li><a title="Contacta con nosotros" href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
+    <div class="inicio__barra">
+      <a class="inicio__marca" href="index.html" aria-label="Rueda Libre, inicio">
+        <img src="./assets/logo.jpg" alt="" width="480" height="135">
+      </a>
+      <nav class="inicio__nav" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="tarifas.html">Tarifas</a></li>
+          <li><a href="reserva.html">Reserva</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="inicio__boton inicio__boton--claro" href="reserva.html">Reserva tu bici</a>
+    </div>
   </header>
 
   <main id="contenido-principal" class="inicio__main">
-    <!-- TODO: un único h1 con el título de la página -->
-    <h1>Muévete libre por Getafe</h1>
-    <!-- TODO (sesión 3): sustituye por el texto real de la carpeta «textos» -->
-    <p>Alquila una bici eléctrica por horas o por días, o deja tu bici en manos de nuestro taller.</p>
+    <section class="inicio__hero inicio__contenedor" aria-labelledby="inicio-titulo">
+      <div class="inicio__hero-texto">
+        <p class="inicio__insignia">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>
+          Getafe · Desde 2009
+        </p>
+        <h1 id="inicio-titulo">Muévete libre por Getafe</h1>
+        <p class="inicio__intro">Alquila una bici eléctrica por horas o por días, o deja tu bici en manos de nuestro taller. Te ayudamos a encontrar la mejor forma de moverte.</p>
+        <div class="inicio__acciones">
+          <a class="inicio__boton" href="reserva.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="18.5" r="3"/><circle cx="18.5" cy="18.5" r="3"/><path d="m5.5 18.5 4-8h5l4 8M9.5 10.5h5m-2-4 2 4m-2-4h3"/></svg>
+            Reserva tu bici
+          </a>
+          <a class="inicio__boton inicio__boton--suave" href="tarifas.html">Mira las tarifas</a>
+        </div>
+      </div>
+      <div class="inicio__hero-imagen">
+        <img src="./assets/bici-montana-800.png" alt="Ilustración de una bicicleta lista para salir a recorrer la ciudad" width="800" height="500">
+      </div>
+    </section>
 
-    <div class="razones__inicio">
-      <h2>Tres razones para elegirnos</h2>
-      <p class="razon">- Bicis listas para salir: revisadas y con la batería cargada.</p>
-      <p class="razon">- Precios claros: sin sorpresas ni letra pequeña.</p>
-      <p class="razon">- Atención cercana: te explicamos cómo funciona la bici antes de que salgas.</p>
+    <section class="inicio__servicios" aria-labelledby="servicios-titulo">
+      <div class="inicio__contenedor">
+        <div class="inicio__seccion-cabecera">
+          <div>
+            <h2 id="servicios-titulo">Alquiler, taller y rutas en un solo lugar</h2>
+            <p>Precios claros, atención cercana y bicis revisadas antes de cada salida.</p>
+          </div>
+          <a class="inicio__horario" href="contacto.html">Ven a conocernos en Getafe</a>
+        </div>
 
-      <h2>Resumen del negocio</h2>
-      <p>Rueda Libre nació en 2009 como un pequeño taller de barrio. Hoy, además de reparar bicicletas, alquilamos bicis eléctricas para que puedas moverte por Getafe y sus alrededores sin esfuerzo y sin atascos.</p>
+        <div class="inicio__tarjetas">
+          <article class="inicio__tarjeta">
+            <div class="inicio__icono inicio__icono--verde" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="11" cy="34" r="7"/><circle cx="37" cy="34" r="7"/><path d="m11 34 9-18h9l8 18M20 16h9m-4-7 4 7m-4-7h6M20 16l8 18"/></svg>
+            </div>
+            <div>
+              <p class="inicio__etiqueta">Alquiler</p>
+              <h3>Bicis eléctricas</h3>
+              <p>Elige entre tres modelos y alquila por horas, días o fines de semana. Casco, candado y cargador incluidos.</p>
+            </div>
+            <a class="inicio__enlace" href="reserva.html">Reserva tu bici <span aria-hidden="true">→</span></a>
+          </article>
 
-      <br>
+          <article class="inicio__tarjeta">
+            <div class="inicio__icono inicio__icono--ambar" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M29 11a11 11 0 0 0-13 14L7 34a5 5 0 0 0 7 7l9-9a11 11 0 0 0 14-13l-7 7-8-8 7-7Z"/></svg>
+            </div>
+            <div>
+              <p class="inicio__etiqueta">Reparación</p>
+              <h3>Taller de bicicletas</h3>
+              <p>Ajustamos frenos y cambios, reparamos pinchazos y revisamos la batería y el motor de tu bici.</p>
+            </div>
+            <a class="inicio__enlace" href="servicios.html">Ver servicios <span aria-hidden="true">→</span></a>
+          </article>
 
-      <a href="reserva.html">Reserva tu bici</a>
-      <a href="tarifas.html">Mira las tarifas</a>
-    </div>
+          <article class="inicio__tarjeta">
+            <div class="inicio__icono inicio__icono--azul" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 42s15-13 15-25a15 15 0 1 0-30 0c0 12 15 25 15 25Z"/><circle cx="24" cy="17" r="5"/><path d="M13 34h-5m32 0h-5"/></svg>
+            </div>
+            <div>
+              <p class="inicio__etiqueta">Fines de semana</p>
+              <h3>Rutas guiadas</h3>
+              <p>Descubre en grupo caminos tranquilos por los alrededores de Getafe, con grupos de hasta ocho personas.</p>
+            </div>
+            <a class="inicio__enlace" href="contacto.html">Consulta las fechas <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <div class="citas__clientes">
-      <cite class="cita-cliente" id="cita-cliente">"Probé una bici eléctrica en Rueda Libre antes de comprar la mía y acerté de lleno." — Luis, cliente desde 2022</cite>
-    </div>
+    <section class="inicio__confianza inicio__contenedor" aria-label="Sobre Rueda Libre">
+      <article class="inicio__razones">
+        <div>
+          <h2>Tres razones para elegirnos</h2>
+          <ul class="inicio__lista">
+            <li><span aria-hidden="true">✓</span><p><strong>Bicis listas para salir:</strong> revisadas y con la batería cargada.</p></li>
+            <li><span aria-hidden="true">✓</span><p><strong>Precios claros:</strong> sin sorpresas ni letra pequeña.</p></li>
+            <li><span aria-hidden="true">✓</span><p><strong>Atención cercana:</strong> te explicamos cómo funciona la bici antes de que salgas.</p></li>
+          </ul>
+        </div>
+        <div class="inicio__historia">
+          <h3>Un taller de barrio desde 2009</h3>
+          <p>Rueda Libre nació como un pequeño taller de barrio en Getafe. Hoy, además de reparar bicicletas, alquilamos bicis eléctricas para que puedas moverte por Getafe y sus alrededores sin esfuerzo y sin atascos.</p>
+        </div>
+      </article>
 
+      <aside class="inicio__complemento">
+        <article class="inicio__opinion">
+          <p class="inicio__etiqueta">★ Opinión de nuestros clientes</p>
+          <blockquote id="cita-cliente">“Probé una bici eléctrica en Rueda Libre antes de comprar la mía y acerté de lleno.” — Luis, cliente desde 2022</blockquote>
+        </article>
+        <article class="inicio__reserva">
+          <h2>¿Listo para salir?</h2>
+          <p>Elige tu bici y nos encargamos de dejarla a punto.</p>
+          <a class="inicio__boton" href="reserva.html">Solicitar una reserva</a>
+        </article>
+      </aside>
+    </section>
   </main>
 
-  <footer>
-    <!-- TODO: dirección, teléfono (tel:) y correo (mailto:) -->
-    <p>&copy; Rueda Libre</p>
-    <p>Direccion: Calle Principal, 123</p>
-    <p>Teléfono: <a href="tel:+34915555555">+34 915 55 55 55</a></p>
-    <p>Correo: <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a></p>
+  <footer class="inicio__footer">
+    <div class="inicio__contenedor inicio__footer-contenido">
+      <div>
+        <p class="inicio__footer-marca">© Rueda Libre</p>
+        <p>Taller y bicis eléctricas en Getafe</p>
+      </div>
+      <address>
+        <span>Calle Principal, 123 · Getafe</span>
+        <a href="tel:+34915555555">+34 915 55 55 55</a>
+        <a href="mailto:info@ruedalibre.es">info@ruedalibre.es</a>
+      </address>
+    </div>
   </footer>
-
 
   <script>
     const citaCliente = document.getElementById("cita-cliente");
@@ -84,6 +165,5 @@
       citaCliente.classList.add("fade-in");
     }, 5000);
   </script>
-
 </body>
 </html>
